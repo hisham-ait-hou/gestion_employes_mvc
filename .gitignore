@@ -1,0 +1,26 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code local
+.vscode/
+
+# Logs et fichiers temporaires
+*.log
+tmp/
+cache/
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Fichiers sensibles éventuels
+.env
+.env.*
+
+# Backups et dossiers locaux
+backups/
+storage/
+uploads/
